@@ -29,7 +29,7 @@ export default function Home() {
           {/* Left */}
           <div>
             <p className="text-[#74c69d] text-sm uppercase tracking-[4px] mb-6">
-              CSE Student · ML & Data Analytics
+              CSE Graduate · ML & Data Analytics
             </p>
 
             <h1 className="text-6xl lg:text-8xl font-black leading-none mb-8">
@@ -131,7 +131,7 @@ export default function Home() {
             building things with data.
           </h2>
           <p className="text-[#b7e4c7] text-lg leading-loose max-w-3xl">
-            I'm a third-year CSE student at College of Engineering Roorkee. I've been working on
+            I'm a Computer Science graduate from College of Engineering Roorkee. I've been working on
             ML projects for a while — mostly around predictive analytics, explainability, and
             building tools that make model outputs understandable. I also did a Python Developer
             internship at Oasis Infobyte where I worked on chat applications and ML-enhanced
